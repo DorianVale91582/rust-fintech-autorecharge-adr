@@ -1,0 +1,19 @@
+# rust-fintech-autorecharge-adr
+
+> Async Rust ADR example for balance-driven auto recharge with audited email notification.
+
+## What this repository proves
+
+User outcome: Shows a small reliability-focused service that decides when to top up a prepaid balance and records the operator notification path.
+Use case: balance protection with audited recharge notice
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.account.autorecharge.configure`
+
+Infrai capabilities used: account.balance, account.autorecharge.configure, account.topup, email.send
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
